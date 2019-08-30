@@ -1,6 +1,5 @@
 # General
 
-
 ## Spezifikation
 * [Internet Standards](https://tools.ietf.org)
 * [OSGi Specs](https://www.osgi.org/developer/specifications/)
